@@ -62,7 +62,9 @@ author_profile: true
 <h2 class="pub-year" id="preprints">Working Preprints</h2>
 <hr class="pub-rule" />
 <ol class="pub-preprints">
-  <li><span class="pub-prep-title">MIU: A Mutual Information Framework for Unlearning</span><span class="pub-prep-pill">In preparation</span></li>
+  <li><span class="pub-prep-title">MIU: An Information Theoretic Framework for Machine Unlearning</span><span class="pub-prep-pill">In preparation</span></li>
+  <li><span class="pub-prep-title">Generalized Variational Inference Framework for Unlearning in Large Language Models</span><span class="pub-prep-pill">In preparation</span></li>
+  <li><span class="pub-prep-title">Towards A High-Probability Convergence of Frobenius-Clipped ASGO: A Matrix Aware Non-convex Analysis</span><span class="pub-prep-pill">In preparation</span></li>
   <li><span class="pub-prep-title">Theoretical Foundations of Machine Unlearning</span><span class="pub-prep-pill">In preparation</span></li>
 </ol>
 

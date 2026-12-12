@@ -11,7 +11,7 @@ date: 2025-08-01
 location: "Bengaluru, India"
 ---
 
-**📌 Logistics:** These notes have been compiled from lectures on the diffusion models by [Prof. Sanjay Shakkottai](); covering sampling theory, stochastic differential equations and functional inequalities, and modern diffusion- and flow-based generative models.
+**📌 Logistics:** These notes have been compiled from lectures on the diffusion models by [Prof. Sanjay Shakkottai](https://sites.google.com/view/sanjay-shakkottai/home); covering sampling theory, stochastic differential equations and functional inequalities, and modern diffusion- and flow-based generative models.
 
 - [Lec-1](/files/Diffusion_notes/01%20Rejection%2C%20MH%20and%20Gibbs%20Sampling.pdf): Rejection, MH and Gibbs Sampling
 - [Lec-2](/files/Diffusion_notes/02%20Langevin%20Sampling%20Setting.pdf): Langevin Sampling Setting
