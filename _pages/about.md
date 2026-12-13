@@ -25,7 +25,7 @@ Recently, I have completed my Ph.D from the [ECE department, Indian Institute of
 </div>
 
 <details>
-<summary style="cursor: pointer; color: SteelBlue; font-size: 0.9em; font-weight: bold; margin-bottom: 0.5em;">📚 Brief Research Summary <span style="font-size: 0.8em; font-weight: normal; color: #888;">(click to expand)</span></summary>
+<summary style="cursor: pointer; color: SteelBlue; font-size: 1em; font-weight: bold; margin-bottom: 0.5em;">📚 Brief Research Statement <span style="font-size: 0.8em; font-weight: normal; color: #888;">(click to expand)</span></summary>
 
 <div class="abstract-text about-summary" style="font-size: 0.9em; color: Black; text-align: justify; margin-top: 0.5em;" markdown="1">
 
