@@ -2,16 +2,16 @@
 title: "📔 Optimal Transport"
 collection: courses
 type: "Graduate Course"
-permalink: /teaching/2022-optimal_transport
+permalink: /teaching/2026-optimal_transport
 venue: "UCSB"
 category: 'Statistics & Information Theory'
 self_initiated: false
 summary: "Monge and Kantorovich problems, narrow topology and compactness, convex analysis and duality, Brenier's characterization of optimal maps, the Wasserstein metric, Benamou-Brenier, and Wasserstein geodesics."
-date: 2022-01-04
+date: 2026-01-04
 location: "Bengaluru, India"
 ---
 
-**📌 Logistics:** These notes are from **Math 260J: Optimal Transport (Winter 2022)**, taught by [Prof. Katy Craig](https://web.math.ucsb.edu/~kcraig/) at UC Santa Barbara ([course page](https://web.math.ucsb.edu/~kcraig/math/260J_W22.html)), which I worked through on my own.
+**📌 Logistics:** These notes are from  ([Math 260J: Optimal Transport (Winter 2022)](https://web.math.ucsb.edu/~kcraig/math/260J_W22.html)), taught by [Prof. Katy Craig](https://web.math.ucsb.edu/~kcraig/) at UC Santa Barbara, which I worked through on my own.
 
 - [Lec-1](/files/Lecture_Notes_OT/OT_Lec1_W22.pdf): Introduction to OT
 - [Lec-2](/files/Lecture_Notes_OT/OT_Lec2_W22.pdf): The Monge problem

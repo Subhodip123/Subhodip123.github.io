@@ -2,12 +2,12 @@
 title: "📔 Foundations of Generative Models"
 collection: courses
 type: "Graduate Course"
-permalink: /teaching/2025-generative_ai
+permalink: /teaching/2026-generative_ai
 venue: "IISc"
 category: 'Foundations of Generative AI'
 self_initiated: false
 summary: "Sampling algorithms (rejection, Metropolis-Hastings, Gibbs, Langevin), SDEs and the Fokker-Planck equation, Poincare and log-Sobolev inequalities, VAEs and GANs, DDPM/DDIM, flow matching, and posterior sampling."
-date: 2025-08-01
+date: 2026-08-01
 location: "Bengaluru, India"
 ---
 

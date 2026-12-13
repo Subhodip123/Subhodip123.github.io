@@ -2,12 +2,12 @@
 title: "📔 Statistical Optimal Transport: Crash Course"
 collection: courses
 type: "Graduate Course"
-permalink: /teaching/2026-stat_ot
+permalink: /teaching/2025-stat_ot
 venue: "ISI & IISc"
 category: 'Statistics & Information Theory'
 self_initiated: true
 summary: "Monge and Kantorovich formulations, Brenier's theorem, Wasserstein distances, dual formulation, computational and statistical OT, and gradient flows."
-date: 2026-01-01
+date: 2025-08-01
 location: "Bengaluru, India"
 ---
 
