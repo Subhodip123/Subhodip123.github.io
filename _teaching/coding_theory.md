@@ -2,12 +2,12 @@
 title: "📔 Coding Theory"
 collection: courses
 type: "Graduate Course"
-permalink: /teaching/2026-coding_theory
+permalink: /teaching/2024-coding_theory
 venue: "IISc"
 category: 'Statistics & Information Theory'
 self_initiated: true
 summary: "Lossless and lossy data compression, channel coding and capacity, Gaussian and constrained channels, lattice codes, rate-distortion theory, multiple-access channels, and random number generation."
-date: 2026-12-01
+date: 2024-12-01
 location: "Bengaluru, India"
 ---
 

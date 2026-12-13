@@ -11,6 +11,6 @@ date: 2023-08-01
 location: "Bengaluru, India"
 ---
 
-**📌 Logistics:** These notes have been compiled from **Advanced Deep Representation Learning (E2-333)** at IISc, a course I also served as a teaching assistant for. Individual lectures will be listed here — coming soon.
+**📌 Logistics:** These notes have been compiled from **Advanced Deep Representation Learning (E2-333)** at IISc, a course I also served as a teaching assistant for. Individual lectures will be listed here in due course.
 
 - [Lecture Notes](https://drive.google.com/drive/folders/18xt2Q64XglMclF-TUl7b42LEpPO-AVJZ): Complete set of lecture notes
